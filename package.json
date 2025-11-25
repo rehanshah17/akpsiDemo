@@ -1,0 +1,12 @@
+{
+  "name": "notes-demo",
+  "version": "1.0.0",
+  "description": "Minimal notes app demo",
+  "main": "server/app.js",
+  "scripts": {
+    "start": "node server/app.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
